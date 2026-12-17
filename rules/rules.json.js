@@ -1,22 +1,22 @@
 {
   "gfwlist": {
     "name": "gfwlist.conf",
-    "date": "2026-12-12 18:17",
-    "md5": "0922bd4ee3a2c99d9a3834cf1dbe2ada",
-    "count": "4447"
+    "date": "2026-12-18 07:03",
+    "md5": "ba4632a53b1cc48d80b5993f94656689",
+    "count": "4448"
   },
   "chnroute": {
     "name": "chnroute.txt",
-    "date": "2026-12-17 09:03",
-    "md5": "88dad6d1cb09b628ba358a401c4c10d4",
-    "count": "3849",
-    "count_ip": "282325998"
+    "date": "2026-12-18 07:03",
+    "md5": "796c8af91090772d23119c06c18cf789",
+    "count": "3848",
+    "count_ip": "282191088"
   },
   "cdn_china": {
     "name": "cdn.txt",
-    "date": "2026-12-17 09:03",
-    "md5": "bf81286cd73761b1e2239fa94bdc683b",
-    "count": "108156"
+    "date": "2026-12-18 07:03",
+    "md5": "f195a2bb7bbcd6a2c778a86336f4a8ce",
+    "count": "108118"
   },
   "apple_china": {
     "name": "apple_china.txt",
